@@ -1,0 +1,61 @@
+# Python environment
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+
+# API keys and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+service_account*.json
+secrets*.json
+.streamlit/secrets.toml
+
+# Private datasets
+data/
+datasets/
+*.csv
+*.xlsx
+*.xls
+*.parquet
+
+# Database and model files
+artifacts/
+*.db
+*.sqlite
+*.sqlite3
+*.pkl
+*.pickle
+*.joblib
+*.h5
+
+# Confidential documents
+*.pdf
+*.docx
+*.pptx
+
+# ZIP files
+*.zip
+*.rar
+*.7z
+
+# Logs
+*.log
+*.tmp
+logs/
+.cache/
+
+# VS Code
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
